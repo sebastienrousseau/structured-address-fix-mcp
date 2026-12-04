@@ -29,8 +29,12 @@ jobs:
       # install .`` cannot resolve it from the published index. Install it
       # unpinned from source first; drop this step once the core ships.
 
+      # Dependencies come hash-pinned from the test tree; the package itself
+      # is installed from the checkout without resolving anything further.
       - name: Install structured-address-fix-mcp
-        run: pip install .
+        run: |
+          pip install --require-hashes -r requirements/test.txt
+          pip install --no-deps -e .
 
       - name: List tools via MCP Inspector CLI
         run: npx --yes @modelcontextprotocol/inspector@2.10.1 --cli structured-address-fix-mcp --method tools/list
