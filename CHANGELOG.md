@@ -29,6 +29,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `@modelcontextprotocol/inspector@2.10.1`, so a new npm publish cannot
   change what CI runs.
 
+### Changed
+
+- Dependency updates: certifi 2026.11.20, opentelemetry-api 1.45.3,
+  pytest-asyncio 1.5.0, ruff 0.17.6, dulwich 1.2.22, filelock 4.3.2,
+  poetry 2.5.2, cyclonedx-bom 9.0.2; the container image moves to
+  `python:3.15-slim`; GitHub Actions updates for CodeQL, Scorecard,
+  cosign-installer and sbom-action.
+- Every action in CI is pinned by commit SHA and every `pip install` is
+  hash-pinned (or `--no-deps` for the package itself), clearing the
+  Scorecard Pinned-Dependencies alerts.
+- `glama.json` carries a descriptive title, and the README's Glama badge
+  uses the MCP server standard's HTML form.
+
 ## [0.0.6] - 2026-10-04
 
 ### Documentation
