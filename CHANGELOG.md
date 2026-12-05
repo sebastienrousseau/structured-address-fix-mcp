@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.0.7] - 2026-12-05
 
 ### Security
 
@@ -41,6 +41,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   Scorecard Pinned-Dependencies alerts.
 - `glama.json` carries a descriptive title, and the README's Glama badge
   uses the MCP server standard's HTML form.
+- Version moves to `0.0.7` in lockstep with `structured-address-fix`
+  0.0.7, in `pyproject.toml`, `__version__`, `server.json`, `glama.json`,
+  `CITATION.cff` (which had stayed at 0.0.5) and the README.
+- `poetry.lock` and the hash-pinned test and lint trees lock
+  `structured-address-fix` 0.0.6, the newest core on PyPI, in place of
+  0.0.4.
 
 ## [0.0.6] - 2026-10-04
 
@@ -192,6 +198,7 @@ addresses are rejected across CBPR+, HVPS+, T2, CHAPS, and Fedwire.
   SBOMs on every GitHub release; NIST SP 800-218 SSDF practice mapping
   in `SECURITY.md`; MCP registry + Glama directory manifests.
 
+[0.0.7]: https://github.com/sebastienrousseau/structured-address-fix-mcp/releases/tag/v0.0.7
 [0.0.6]: https://github.com/sebastienrousseau/structured-address-fix-mcp/releases/tag/v0.0.6
 [0.0.5]: https://github.com/sebastienrousseau/structured-address-fix-mcp/releases/tag/v0.0.5
 [0.0.1]: https://github.com/sebastienrousseau/structured-address-fix-mcp/releases/tag/v0.0.2
