@@ -730,9 +730,9 @@ starlette==1.7.0 \
     # via
     #   mcp
     #   sse-starlette
-structured-address-fix==0.0.4 \
-    --hash=sha256:1e943efade0be08c07b2a267bb0bd7bcf7ba1bcfcdc4daaf208f98b1ada28e8f \
-    --hash=sha256:dc7d43ad3baee7f5c56ff1d85adecea3ac12f1153e0c7495577bafc47dfd9e22
+structured-address-fix==0.0.6 \
+    --hash=sha256:20bedac3081d339e7fd3dee1a935fba2ed5c63f59e0e63573a81dfe54ac76a23 \
+    --hash=sha256:40b15725cd0263c30506c1e89fc5ec8447dcfca07de2d5cb7b931a48149d2cbe
     # via -r requirements/test.in
 tabulate==0.10.0 \
     --hash=sha256:e2cfde8f79420f6deeffdeda9aaec3b6bc5abce947655d17ac662b126e48a60d \

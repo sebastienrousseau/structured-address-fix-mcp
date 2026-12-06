@@ -1833,14 +1833,14 @@ files = [
 
 [[package]]
 name = "structured-address-fix"
-version = "0.0.4"
+version = "0.0.6"
 description = "ISO 20022 structured-address remediation and payment-rejection prevention for the November 2026 cliff."
 optional = false
 python-versions = "<4.0,>=3.12"
 groups = ["main"]
 files = [
-    {file = "structured_address_fix-0.0.4-py3-none-any.whl", hash = "sha256:1e943efade0be08c07b2a267bb0bd7bcf7ba1bcfcdc4daaf208f98b1ada28e8f"},
-    {file = "structured_address_fix-0.0.4.tar.gz", hash = "sha256:dc7d43ad3baee7f5c56ff1d85adecea3ac12f1153e0c7495577bafc47dfd9e22"},
+    {file = "structured_address_fix-0.0.6-py3-none-any.whl", hash = "sha256:40b15725cd0263c30506c1e89fc5ec8447dcfca07de2d5cb7b931a48149d2cbe"},
+    {file = "structured_address_fix-0.0.6.tar.gz", hash = "sha256:20bedac3081d339e7fd3dee1a935fba2ed5c63f59e0e63573a81dfe54ac76a23"},
 ]
 
 [package.dependencies]
