@@ -51,6 +51,7 @@ The server speaks stdio by default; ``--transport streamable-http`` or
 
 from __future__ import annotations
 
+import argparse
 import json
 import re
 import unicodedata
@@ -977,16 +978,13 @@ def policy_resource(policy_id: str) -> str:
     return json.dumps(_dump(info))
 
 
+def build_parser() -> argparse.ArgumentParser:
+    """The command line of ``structured-address-fix-mcp``; ``make man`` reads it."""
+    return _cli.build_parser("structured-address-fix-mcp", __version__)
+
+
 def main(argv: list[str] | None = None) -> None:
-    """Run the MCP server (the ``structured-address-fix-mcp`` entry point).
-
-    stdio by default; ``--transport streamable-http`` or ``--transport sse``
-    listens on ``--host``/``--port`` instead. See
-    :mod:`structured_address_fix_mcp._cli`.
-
-    Args:
-        argv: Command-line arguments; ``None`` reads ``sys.argv[1:]``.
-    """
+    """Run the MCP server; :mod:`structured_address_fix_mcp._cli` has the flags."""
     _cli.serve(server, argv, "structured-address-fix-mcp", __version__)
 
 
